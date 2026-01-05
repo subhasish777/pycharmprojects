@@ -1,0 +1,4 @@
+This is a sample file created using X mode in file handling 
+This is second line
+This line is being written using the append mode A mode 
+this is the next line

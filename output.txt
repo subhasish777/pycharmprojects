@@ -1,0 +1,2 @@
+python rocks
+learning python

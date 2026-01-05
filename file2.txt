@@ -1,0 +1,4 @@
+
+This line is being written using the append mode A mode 
+A mode also creates a new file if it doesnt exist
+this is the next line

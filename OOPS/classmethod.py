@@ -1,0 +1,1 @@
+#class method as an example is used to work with class variables
